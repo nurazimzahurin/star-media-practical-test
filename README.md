@@ -11,49 +11,65 @@
 
 1. **Clone the repository**
 
+```
 git clone https://github.com/nurazimzahurin/star-media-practical-test.git
 cd star-media-practical-test
+```
 
-2. **Install PHP dependencies**
+2. **Copy and configure environment file**
 
-composer install
+```
+cp .env.example .env
+```
 
-3. **Copy and configure environment file**
-
-cp .env.example .env  
-
-- Update `.env` with your database credentials and other settings.
-
-4. **Generate application key**
-
-php artisan key:generate
-
-5. **Set up the database**
+3. **Set up the database**
 
 - Create a MySQL database.  
-- Update `.env` with the database name, username, and password.
+- Update `.env` `DB_CONNECTION=mysql` with the database name, username, and password.
+
+4. **Install PHP dependencies**
+
+```
+composer install
+```
+
+5. **Generate application key**
+
+```
+php artisan key:generate
+```
 
 6. **Run migrations**
 
+```
 php artisan migrate
+```
 
-7. **Install Node.js dependencies**
+7. **Run database seeders**
 
+```
+php artisan db:seed --class="UsersSeeder"
+php artisan db:seed --class="ConsentVersionsSeeder"
+```
+
+8. **Install Node.js dependencies**
+
+```
 npm install
+```
 
-8. **Compile assets**
+9. **Compile assets**
 
-npm run dev 
+```
+npm run dev
+```
 
-9. **Serve the application**
+10. **Serve the application in a different terminal**
 
-php artisan serve  
+```
+php artisan serve
+```
 
 - Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ---
-
-9. **Run database seeders**
-
-php artisan db:seed --class="UsersSeeder"
-php artisan db:seed --class="ConsentVersionsSeeder"
