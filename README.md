@@ -11,8 +11,8 @@
 
 1. **Clone the repository**
 
-git clone <your-repo-url>  
-cd <project-folder>
+git clone https://github.com/nurazimzahurin/star-media-practical-test.git
+cd star-media-practical-test
 
 2. **Install PHP dependencies**
 
